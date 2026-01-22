@@ -5,9 +5,9 @@ import birdImage from "../assets/bird.png";
 const landingPages = [
   {
     id: 1,
-    title: "Proof",
+    title: "Projects",
     description:
-      "The work speaks. Projects that shaped how I think about interfaces.",
+      "It's just something I like to do by myself or with others. :)",
     preview: "linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%)",
     path: "/projectShowCase",
   },
@@ -87,8 +87,8 @@ export default function Directory() {
         {/* Hero - Left aligned with bird inline */}
         <div className="mb-10 flex flex-col lg:flex-row lg:items-center gap-8">
           <div className="flex-1">
-            <h1 className="text-6xl md:text-7xl lg:text-8xl font-light tracking-tight mb-4 leading-[1.15] font-bytebounce">
-              Front End - Engineer & Designer & Developer
+            <h1 className="text-2 sm:text-3xl lg:text-6xl font-light tracking-tight mb-4 leading-[1.15] font-bytebounce">
+              Engineer | Designer | Developer | Builder 
             </h1>
             <div className="flex items-center gap-4 text-lg mb-4">
               <a
@@ -168,7 +168,7 @@ export default function Directory() {
                     {page.description}
                   </p>
                   <div className="flex items-center text-xs text-white/30 group-hover:text-white/60 transition-colors tracking-wide">
-                    <span>Explore</span>
+                    <span>Click me :D</span>
                     <svg
                       className="w-3 h-3 ml-1.5 transform group-hover:translate-x-0.5 transition-transform"
                       fill="none"

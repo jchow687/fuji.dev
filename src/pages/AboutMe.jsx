@@ -32,9 +32,6 @@ export default function AboutMe() {
                   Joshua Chow
                 </span>
               </h1>
-              <p className="text-xl text-white/50 max-w-md mb-8 leading-relaxed">
-                A passionate Front End Engineer, Developer, and Designer studying Computer Science at UC Santa Cruz with a focus on Technology Information Management.
-              </p>
               <p className="text-lg text-white/40 max-w-md mb-12 leading-relaxed">
                 I love building beautiful, intuitive, and performant web experiences. When I'm not coding, you can find me exploring new design trends and learning new technologies.
               </p>
