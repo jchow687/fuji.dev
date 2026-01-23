@@ -64,12 +64,12 @@ export default function Directory() {
     <div className="min-h-screen bg-[#0a0a0a] text-white noise-bg vignette">
       {/* Header */}
       <header className="border-b border-white/10 px-4 sm:px-6 lg:px-8 py-4 sm:py-6 relative z-10">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex items-center justify-center gap-4 sm:gap-6">
           <Link
             to="/"
             className="flex items-center gap-2 sm:gap-3 hover:opacity-80 transition-opacity"
           >
-            <div className="w-8 h-8 sm:w-10 sm:h-10 bg-white rounded-lg flex items-center justify-center">
+            <div className="w-8 h-8 sm:w-10 sm:h-10 bg-white rounded-lg flex items-center justify-center ">
               <span className="text-black font-bold text-lg sm:text-xl">F</span>
             </div>
             <span className="text-lg sm:text-xl font-semibold tracking-tight">
@@ -155,7 +155,10 @@ export default function Directory() {
                 }}
               >
                 {/* Content - counter-skew to keep text straight */}
-                <div className="p-5 sm:p-6 lg:p-8" style={{ transform: "skewX(4deg)" }}>
+                <div
+                  className="p-5 sm:p-6 lg:p-8"
+                  style={{ transform: "skewX(4deg)" }}
+                >
                   <div className="flex items-baseline justify-between mb-2 sm:mb-3">
                     <h3 className="text-xl sm:text-2xl font-medium tracking-tight group-hover:text-white transition-colors">
                       {page.title}
