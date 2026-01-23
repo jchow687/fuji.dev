@@ -63,16 +63,16 @@ export default function Directory() {
   return (
     <div className="min-h-screen bg-[#0a0a0a] text-white noise-bg vignette">
       {/* Header */}
-      <header className="border-b border-white/10 px-8 py-6 relative z-10">
+      <header className="border-b border-white/10 px-4 sm:px-6 lg:px-8 py-4 sm:py-6 relative z-10">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <Link
             to="/"
-            className="flex items-center gap-3 hover:opacity-80 transition-opacity"
+            className="flex items-center gap-2 sm:gap-3 hover:opacity-80 transition-opacity"
           >
-            <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
-              <span className="text-black font-bold text-xl">F</span>
+            <div className="w-8 h-8 sm:w-10 sm:h-10 bg-white rounded-lg flex items-center justify-center">
+              <span className="text-black font-bold text-lg sm:text-xl">F</span>
             </div>
-            <span className="text-xl font-semibold tracking-tight">
+            <span className="text-lg sm:text-xl font-semibold tracking-tight">
               fuji.dev
             </span>
           </Link>
@@ -83,14 +83,14 @@ export default function Directory() {
       </header>
 
       {/* Main Content */}
-      <main className="max-w-6xl mx-auto px-8 py-10 relative z-10">
+      <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10 relative z-10">
         {/* Hero - Left aligned with bird inline */}
-        <div className="mb-10 flex flex-col lg:flex-row lg:items-center gap-8">
+        <div className="mb-8 sm:mb-10 flex flex-col lg:flex-row lg:items-center gap-6 sm:gap-8">
           <div className="flex-1">
-            <h1 className="text-2 sm:text-3xl lg:text-6xl font-light tracking-tight mb-4 leading-[1.15] font-bytebounce">
-              Engineer | Designer | Developer | Builder 
+            <h1 className="text-fluid-hero font-light tracking-tight mb-3 sm:mb-4 leading-[1.15] font-bytebounce">
+              Engineer | Designer | Developer | Builder
             </h1>
-            <div className="flex items-center gap-4 text-lg mb-4">
+            <div className="flex flex-wrap items-center gap-2 sm:gap-4 text-sm sm:text-base lg:text-lg mb-3 sm:mb-4">
               <a
                 href="https://www.linkedin.com/in/joshua-chow-3a235a1aa/"
                 target="_blank"
@@ -120,10 +120,10 @@ export default function Directory() {
               <span className="text-white/20">|</span>
               <span className="text-white/40">Discord: joshiepoopie</span>
             </div>
-            <p className="text-white/40 text-xl mb-6 leading-relaxed max-w-3xl">
+            <p className="text-white/40 text-fluid-base mb-4 sm:mb-6 leading-relaxed max-w-3xl">
               Joshua Chow — San Francisco Bay Area
             </p>
-            <p className="text-white/30 text-base font-bytebounce">
+            <p className="text-white/30 text-sm sm:text-base font-bytebounce">
               Computer Science @ UCSC · Technology Information Management
             </p>
           </div>
@@ -134,13 +134,13 @@ export default function Directory() {
               ref={birdRef}
               src={birdImage}
               alt="Bird mascot"
-              className="w-32 h-32 rounded-2xl object-contain bg-white border-4 border-white p-2 magnetic"
+              className="w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-2xl object-contain bg-white border-2 sm:border-4 border-white p-1.5 sm:p-2 magnetic"
             />
           </div>
         </div>
 
         {/* Cards - Rhombus style */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8 max-w-4xl">
           {landingPages.map((page) => (
             <Link
               key={page.id}
@@ -155,16 +155,16 @@ export default function Directory() {
                 }}
               >
                 {/* Content - counter-skew to keep text straight */}
-                <div className="p-8" style={{ transform: "skewX(4deg)" }}>
-                  <div className="flex items-baseline justify-between mb-3">
-                    <h3 className="text-2xl font-medium tracking-tight group-hover:text-white transition-colors">
+                <div className="p-5 sm:p-6 lg:p-8" style={{ transform: "skewX(4deg)" }}>
+                  <div className="flex items-baseline justify-between mb-2 sm:mb-3">
+                    <h3 className="text-xl sm:text-2xl font-medium tracking-tight group-hover:text-white transition-colors">
                       {page.title}
                     </h3>
                     <span className="text-[10px] text-white/25 tracking-widest uppercase">
                       0{page.id}
                     </span>
                   </div>
-                  <p className="text-sm text-white/40 leading-relaxed mb-6">
+                  <p className="text-xs sm:text-sm text-white/40 leading-relaxed mb-4 sm:mb-6">
                     {page.description}
                   </p>
                   <div className="flex items-center text-xs text-white/30 group-hover:text-white/60 transition-colors tracking-wide">
@@ -190,7 +190,7 @@ export default function Directory() {
         </div>
 
         {/* Footer Note - More understated */}
-        <div className="mt-12 pt-6 border-t border-white/5">
+        <div className="mt-8 sm:mt-10 lg:mt-12 pt-4 sm:pt-6 border-t border-white/5">
           <p className="text-xs text-white/25 tracking-wide">
             Design is how it works.
           </p>
